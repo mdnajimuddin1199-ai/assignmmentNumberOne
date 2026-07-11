@@ -222,56 +222,86 @@ cursor: pointer;
 
 /* card section end */
 
-/* FAQ Section Styles */
-.faq-section {
-    padding: 5rem 2rem;
-    max-width: 1200px;
-    margin: 0 auto;
+
+/* ai replace section start */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
-.faq-head {
-    text-align: center;
-    margin-bottom: 4rem;
+body{
+    font-family:sans-serif;
+    background:#f5f7fb;
 }
 
-.faq-head h2 {
-    font-size: 2.5rem;
-    font-weight: 700;
-    color: #000;
-    margin-bottom: 0.5rem;
+.faq{
+    width:90%;
+    max-width:900px;
+    margin:80px auto;
 }
 
-.faq-head p {
-    color: #666;
-    font-size: 1.1rem;
+.faq-title{
+    text-align:center;
+    margin-bottom:40px;
 }
 
-/* 2 Column Grid for Questions */
-.faq-grid {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 2.5rem;
+.faq-title h2{
+    font-size:42px;
+    margin-bottom:10px;
 }
 
-.faq-item {
-    flex: 1 1 calc(50% - 2.5rem); /* স্ক্রিন বড় থাকলে পাশাপাশি ২টা দেখাবে */
-    min-width: 300px; /* মোবাইল স্ক্রিনে ১টা করে নিচে নিচে চলে যাবে */
+.faq-title p{
+    color:#666;
 }
 
-.faq-item h3 {
-    font-size: 1.3rem;
-    font-weight: 600;
-    color: #000;
-    margin-bottom: 1rem;
-    position: relative;
+details{
+    background:#fff;
+    border-radius:12px;
+    margin-bottom:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    overflow:hidden;
 }
 
-.faq-item p {
-    color: #555;
-    line-height: 1.6;
-    font-size: 1rem;
+summary{
+    list-style:none;
+    cursor:pointer;
+    padding:22px 25px;
+    font-size:20px;
+    font-weight:600;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
 }
 
+summary::-webkit-details-marker{
+    display:none;
+}
+
+summary::after{
+    content:"+";
+    width:34px;
+    height:34px;
+    border-radius:50%;
+    background:#4f46e5;
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    transition:.3s;
+}
+
+details[open] summary::after{
+    content:"−";
+}
+
+details p{
+    padding:0 25px 25px;
+    color:#555;
+    line-height:1.8;
+}
 /* footer section design */
 
 .footer{
